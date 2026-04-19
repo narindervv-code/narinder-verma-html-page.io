@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Table Layout</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+        td {
+            border: 1px solid #999;
+            padding: 15px;
+            vertical-align: top;
+            height: 60px;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <!-- Top row -->
+    <tr>
+        <td colspan="4">
+            1/2/3/4/5/6/7/8/9/10/11/12/13/14/15/16
+        </td>
+    </tr>
+
+    <!-- Second row -->
+    <tr>
+        <td colspan="2">
+            17/18/19/20
+        </td>
+        <td colspan="2">
+            21/22/23/24
+        </td>
+    </tr>
+
+    <!-- Third row -->
+    <tr>
+        <td colspan="2">
+            25/26/27/28
+        </td>
+        <td colspan="2">
+            29/30/31/32
+        </td>
+    </tr>
+
+    <!-- Bottom layout (empty structured cells) -->
+    <tr>
+        <td rowspan="2"></td>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+</table>
+
+</body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Complex Table</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+    }
+    table {
+        width: 80%;
+        margin: 20px auto;
+        border-collapse: collapse;
+    }
+    td {
+        border: 1px solid #999;
+        padding: 10px;
+        vertical-align: top;
+        height: 50px;
+        width: 25%;
+    }
+</style>
+</head>
+<body>
+
+<table>
+    <!-- Row 1 -->
+    <tr>
+        <td>5</td>
+        <td>6</td>
+        <td rowspan="3">7/11/15</td>
+        <td>8</td>
+    </tr>
+
+    <!-- Row 2 -->
+    <tr>
+        <td>9/10</td>
+        <td></td>
+        <td>12</td>
+    </tr>
+
+    <!-- Row 3 -->
+    <tr>
+        <td>13</td>
+        <td>14</td>
+        <td>16</td>
+    </tr>
+
+    <!-- Row 4 -->
+    <tr>
+        <td>17</td>
+        <td rowspan="2">18/22/26/30</td>
+        <td colspan="2">19/20/23/24</td>
+    </tr>
+
+    <!-- Row 5 -->
+    <tr>
+        <td>21</td>
+        <td>27</td>
+        <td>28</td>
+    </tr>
+
+    <!-- Row 6 -->
+    <tr>
+        <td>25</td>
+        <td></td>
+        <td>31</td>
+        <td>32</td>
+    </tr>
+
+    <!-- Row 7 -->
+    <tr>
+        <td rowspan="3">29/33/37/41</td>
+        <td>34</td>
+        <td>35</td>
+        <td>36</td>
+    </tr>
+
+    <!-- Row 8 -->
+    <tr>
+        <td colspan="3">38/39/40</td>
+    </tr>
+
+    <!-- Row 9 -->
+    <tr>
+        <td>42</td>
+        <td>43</td>
+        <td>44</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
